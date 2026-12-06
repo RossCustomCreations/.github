@@ -6,4 +6,4 @@ Springfield, Missouri studio for web design, AI contracting, and maker work.
 - **AI automation and agent tooling** built with Grok and other models
 - **3D printing, laser engraving, and handmade goods**
 
-Maintained by [@cr055](https://github.com/cr055). Visit our website or reach out at chris@cr055.com.
+Maintained by [@cr055](https://github.com/cr055). Website: [madebyross.co](https://madebyross.co) · chris@cr055.com
